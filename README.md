@@ -354,3 +354,4 @@ The next phase will expand the project using additional analytical tools.
 The goal of this project is to demonstrate how structured data analysis, statistical techniques and business-oriented interpretation can transform customer information into meaningful insights that support better customer retention decisions.
 
 ---
+
